@@ -1,0 +1,269 @@
+:root {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  color: #171a2b;
+  background: #f2f4fb;
+  line-height: 1.5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(900px 420px at 10% -10%, #dfe4ff, transparent 60%),
+    #f2f4fb;
+}
+
+code {
+  font-family: 'Cascadia Code', Consolas, monospace;
+  font-size: 0.88em;
+  color: #3d49d8;
+}
+
+.app {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hero {
+  padding: 28px 30px;
+  border-radius: 20px;
+  color: #fff;
+  background: linear-gradient(135deg, #1a1e3d, #3b3f8f);
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.hero h1 {
+  margin: 14px 0 8px;
+  font-size: 1.9rem;
+}
+
+.hero__lead {
+  margin: 0;
+  max-width: 620px;
+  color: #cdd3f5;
+  font-size: 0.95rem;
+}
+
+.hero__lead code {
+  color: #e8ebff;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: #fff;
+  border: 1px solid #e2e6f2;
+}
+
+.btn {
+  padding: 9px 16px;
+  border-radius: 9px;
+  border: 1px solid transparent;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #fff;
+  background: #5563ff;
+  cursor: pointer;
+}
+
+.btn:hover:not(:disabled) {
+  background: #3d49d8;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn--ghost {
+  color: #3d49d8;
+  background: #eceeff;
+  border-color: #cfd5ff;
+}
+
+.btn--ghost:hover:not(:disabled) {
+  background: #dfe3ff;
+}
+
+.btn--small {
+  padding: 6px 12px;
+  font-size: 0.82rem;
+}
+
+.status {
+  margin-left: auto;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-family: 'Cascadia Code', Consolas, monospace;
+  font-size: 0.76rem;
+  font-weight: 600;
+  background: #f1f3fa;
+  color: #5a617d;
+}
+
+.status--loading {
+  background: #fdf3e2;
+  color: #ad6a08;
+}
+
+.status--error {
+  background: #fdecef;
+  color: #cf2e40;
+}
+
+.status--success {
+  background: #e6f7ee;
+  color: #128a4a;
+}
+
+.panel {
+  padding: 20px;
+  border-radius: 16px;
+  background: #fff;
+  border: 1px solid #e2e6f2;
+  min-height: 180px;
+}
+
+.hint {
+  color: #737a94;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #3f455c;
+  font-size: 0.92rem;
+}
+
+.spinner {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid rgba(85, 99, 255, 0.25);
+  border-top-color: #5563ff;
+  animation: spin 0.75s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.error {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 16px;
+  border-radius: 12px;
+  background: #fdecef;
+  border: 1px solid #f4c6ce;
+  color: #7c1f2b;
+  font-size: 0.9rem;
+}
+
+.error p {
+  margin: 0;
+}
+
+.tasks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task {
+  display: flex;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: #f8f9ff;
+  border: 1px solid #e2e6f2;
+}
+
+.task__dot {
+  width: 10px;
+  height: 10px;
+  flex: 0 0 auto;
+  margin-top: 7px;
+  border-radius: 50%;
+}
+
+.task__body {
+  min-width: 0;
+}
+
+.task__body h2 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.task__id {
+  margin-left: 8px;
+  font-family: 'Cascadia Code', Consolas, monospace;
+  font-size: 0.74rem;
+  font-weight: 400;
+  color: #737a94;
+}
+
+.task__body p {
+  margin: 4px 0 8px;
+  font-size: 0.88rem;
+  color: #3f455c;
+}
+
+.task__tags {
+  display: flex;
+  gap: 8px;
+}
+
+.tag {
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: #3f455c;
+  background: #fff;
+  border: 1px solid #e2e6f2;
+}
+
+.tag--done {
+  color: #128a4a;
+  background: #e6f7ee;
+  border-color: #bfe8d2;
+}
+
+.footer {
+  font-size: 0.78rem;
+  color: #737a94;
+  padding: 0 4px;
+}
