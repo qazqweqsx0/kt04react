@@ -14,7 +14,6 @@ export default function App() {
   const tasks = useTasksStore((state) => state.tasks)
   const loadTasks = useTasksStore((state) => state.loadTasks)
 
-  // Первичная загрузка: GET /tasks/ при открытии страницы.
   useEffect(() => {
     void loadTasks()
   }, [loadTasks])
